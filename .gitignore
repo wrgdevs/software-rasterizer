@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+ipch/
+
+# Build output
+x64/
+Debug/
+Release/
+.vscode/
+out/
+build/
+
+# Binaries and intermediates
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ipdb
+*.iobj
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.ilk
+*.exp
+*.pch
+*.ipch
+*.idb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local runtime/editor files
+imgui.ini
